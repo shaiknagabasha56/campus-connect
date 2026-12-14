@@ -2,7 +2,7 @@
 # 🎓 Campus Connect
 
 > **A centralized digital platform for managing and accessing campus information.**
-> HOSTED LINK: <a href="https://campus-connect-l3ik.onrender.com">click here</a>
+ HOSTED LINK: <a href="https://campus-connect-l3ik.onrender.com">click here</a>
 
 ---
 
