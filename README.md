@@ -178,7 +178,7 @@ The Main Administrator has higher-level access to manage the overall platform an
 ---
 
 ## 🏗️ System Architecture
-![Uploading image.png…]()
+https://github.com/shaiknagabasha56/campus-connect/issues/10#issue-7006929678
 
 
 ```text
