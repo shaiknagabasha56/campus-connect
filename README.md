@@ -1,24 +1,3 @@
-## Important: database migration for multi-format updates and complaints
-
-If you are upgrading an existing Campus Connect database, run this file in MySQL Workbench
-against the **same database configured in your project's `.env`** before starting Flask:
-
-`migrations/20261031_updates_attachments_and_complaint_routing.sql`
-
-This migration is safe to run more than once. It checks each required column/index first,
-adds only missing items, and preserves existing update and complaint rows. It adds:
-- `updates.attachment_url`, `updates.attachment_name`, `updates.attachment_mime`
-- `complaints.organization_id`, `complaints.email`, `complaints.branch`,
-  `complaints.year`, `complaints.semester`
-- an organization/date index for complaint listing
-
-After running it, the final `SHOW COLUMNS` statements in the SQL editor should show
-`attachment_url`, `attachment_name`, `attachment_mime`, `organization_id`, and `email`.
-
-The errors `Unknown column 'u.attachment_url'` and
-`Unknown column 'email' in 'field list'` mean the running database is missing these
-columns; restarting Flask alone will not fix a schema mismatch. Do not drop or recreate
-your database to resolve this.
 
 # 🎓 Campus Connect
 
