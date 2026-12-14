@@ -628,10 +628,15 @@ Made with ❤️ by **Team Catalyst**
 
 </p>
 
-## Updates attachments and organization complaints
+## Team members:
+Shaik Nagabasha - team lead
+Harshitha - Ui/Ux designer
+Syed Khasim Shahid - backend developer
+Shanmuka Lakshmi - backend developer
+Jyothi - backend developer
+Vyshnavi - R&D
 
-- Admins can keep the existing optional cover image and attach one PDF, Office document, spreadsheet, presentation, video, audio, text, or ZIP file to each update. Attachments are uploaded to Cloudinary and saved as metadata in MySQL.
-- Student update details preview videos/audio and supported documents where the browser/Google viewer supports them, and provide a download link for the original attachment.
-- Complaint submissions from category pages are stored with the originating organization. Each organization admin sees and updates only complaints assigned to that organization.
-- Before deploying these changes, back up MySQL and run `migrations/20261031_updates_attachments_and_complaint_routing.sql` once. See `migrations/README.md`.
-- Configure Cloudinary with upload permissions for the file types you plan to accept. The application currently limits update attachments to 100 MB and the total multipart request to 110 MB.
+
+
+
+
