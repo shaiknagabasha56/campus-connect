@@ -178,6 +178,8 @@ The Main Administrator has higher-level access to manage the overall platform an
 ---
 
 ## 🏗️ System Architecture
+![Uploading image.png…]()
+
 
 ```text
                     ┌─────────────────┐
